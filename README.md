@@ -1,0 +1,3 @@
+# The Glanville Journal
+
+Static public website, initial release. Preview by opening index.html or running `python3 -m http.server 8000` from this directory. Deploy from the root of the main branch on GitHub Pages. No build or third-party dependencies. The front page is a copy of the latest permanent edition with adjusted relative URLs. Future Python publishing code should update index.html and archive.html while adding new date-specific editions and chart files; never silently replace past editions. No raw aircraft records or credentials are included. RSS and automated generation are not implemented yet.
