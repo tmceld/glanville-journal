@@ -1,0 +1,455 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="530" viewBox="0 0 920 530">
+<rect width="920" height="530" fill="#fff"/>
+<defs><pattern id="sparse" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#707780" stroke-width="1.3" opacity=".7"/></pattern></defs>
+<g font-family="Arial,sans-serif" fill="#182638">
+<text x="28" y="34" font-size="15" font-weight="bold" letter-spacing="2">GLANVILLE OBSERVATORY</text>
+<text x="28" y="68" font-size="26" font-weight="bold">Wind speed by time and pressure altitude</text>
+<text x="28" y="91" font-size="14" >2026-12-22 UTC · Exploratory regional medians · 30,281 aircraft-minute samples</text>
+<rect x="87" y="379" width="32" height="28" fill="#c0dcd3"><title>00:00 UTC; 0–5000 ft; median 26; 69 samples; 13 aircraft</title></rect>
+<rect x="87" y="350" width="32" height="28" fill="#c0dcd3"><title>00:00 UTC; 5000–10000 ft; median 26; 63 samples; 16 aircraft</title></rect>
+<rect x="87" y="321" width="32" height="28" fill="#d0e3d9"><title>00:00 UTC; 10000–15000 ft; median 18.0; 52 samples; 17 aircraft</title></rect>
+<rect x="87" y="292" width="32" height="28" fill="#dde8de"><title>00:00 UTC; 15000–20000 ft; median 11.5; 36 samples; 17 aircraft</title></rect>
+<rect x="87" y="263" width="32" height="28" fill="#bcdbd1"><title>00:00 UTC; 20000–25000 ft; median 28; 33 samples; 13 aircraft</title></rect>
+<rect x="87" y="234" width="32" height="28" fill="#b1d4cc"><title>00:00 UTC; 25000–30000 ft; median 33; 27 samples; 12 aircraft</title></rect>
+<rect x="87" y="205" width="32" height="28" fill="#b9d9d0"><title>00:00 UTC; 30000–35000 ft; median 29.5; 36 samples; 13 aircraft</title></rect>
+<rect x="87" y="176" width="32" height="28" fill="#9fc9c2"><title>00:00 UTC; 35000–40000 ft; median 40.0; 84 samples; 12 aircraft</title></rect>
+<rect x="87" y="147" width="32" height="28" fill="#84b8b3"><title>00:00 UTC; 40000–45000 ft; median 51.0; 40 samples; 4 aircraft</title></rect>
+<rect x="87" y="118" width="32" height="28" fill="#f0f1f3"><title>00:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="120" y="379" width="32" height="28" fill="#c0dcd3"><title>01:00 UTC; 0–5000 ft; median 26; 25 samples; 4 aircraft</title></rect>
+<rect x="120" y="350" width="32" height="28" fill="#c0dcd3"><title>01:00 UTC; 5000–10000 ft; median 26; 15 samples; 4 aircraft</title></rect>
+<rect x="120" y="321" width="32" height="28" fill="#cbe1d7"><title>01:00 UTC; 10000–15000 ft; median 20.5; 14 samples; 6 aircraft</title></rect>
+<rect x="120" y="292" width="32" height="28" fill="#e3eae0"><title>01:00 UTC; 15000–20000 ft; median 8.5; 10 samples; 5 aircraft</title></rect>
+<rect x="120" y="263" width="32" height="28" fill="#cee2d8"><title>01:00 UTC; 20000–25000 ft; median 19.0; 6 samples; 3 aircraft</title></rect>
+<rect x="120" y="234" width="32" height="28" fill="#f0f1f3"><title>01:00 UTC; 25000–30000 ft; median 25.5; 6 samples; 2 aircraft</title></rect>
+<rect x="120" y="234" width="32" height="28" fill="url(#sparse)"/>
+<rect x="120" y="205" width="32" height="28" fill="#f0f1f3"><title>01:00 UTC; 30000–35000 ft; median 25.0; 8 samples; 2 aircraft</title></rect>
+<rect x="120" y="205" width="32" height="28" fill="url(#sparse)"/>
+<rect x="120" y="176" width="32" height="28" fill="#c2ddd4"><title>01:00 UTC; 35000–40000 ft; median 25; 15 samples; 4 aircraft</title></rect>
+<rect x="120" y="147" width="32" height="28" fill="#f0f1f3"><title>01:00 UTC; 40000–45000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="120" y="118" width="32" height="28" fill="#f0f1f3"><title>01:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="153" y="379" width="32" height="28" fill="#f0f1f3"><title>02:00 UTC; 0–5000 ft; median 27.5; 6 samples; 1 aircraft</title></rect>
+<rect x="153" y="379" width="32" height="28" fill="url(#sparse)"/>
+<rect x="153" y="350" width="32" height="28" fill="#bcdbd1"><title>02:00 UTC; 5000–10000 ft; median 28; 13 samples; 5 aircraft</title></rect>
+<rect x="153" y="321" width="32" height="28" fill="#c0dcd3"><title>02:00 UTC; 10000–15000 ft; median 26.0; 12 samples; 6 aircraft</title></rect>
+<rect x="153" y="292" width="32" height="28" fill="#dce7dd"><title>02:00 UTC; 15000–20000 ft; median 12.0; 10 samples; 5 aircraft</title></rect>
+<rect x="153" y="263" width="32" height="28" fill="#d5e5db"><title>02:00 UTC; 20000–25000 ft; median 15.5; 28 samples; 6 aircraft</title></rect>
+<rect x="153" y="234" width="32" height="28" fill="#d6e5db"><title>02:00 UTC; 25000–30000 ft; median 15.0; 18 samples; 4 aircraft</title></rect>
+<rect x="153" y="205" width="32" height="28" fill="#87bab5"><title>02:00 UTC; 30000–35000 ft; median 50.0; 36 samples; 4 aircraft</title></rect>
+<rect x="153" y="176" width="32" height="28" fill="#639da0"><title>02:00 UTC; 35000–40000 ft; median 67.5; 36 samples; 5 aircraft</title></rect>
+<rect x="153" y="147" width="32" height="28" fill="#f0f1f3"><title>02:00 UTC; 40000–45000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="153" y="118" width="32" height="28" fill="#f0f1f3"><title>02:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="186" y="379" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 0–5000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="186" y="350" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 5000–10000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="186" y="321" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 10000–15000 ft; median 24.5; 2 samples; 1 aircraft</title></rect>
+<rect x="186" y="321" width="32" height="28" fill="url(#sparse)"/>
+<rect x="186" y="292" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 15000–20000 ft; median 9.5; 2 samples; 1 aircraft</title></rect>
+<rect x="186" y="292" width="32" height="28" fill="url(#sparse)"/>
+<rect x="186" y="263" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 20000–25000 ft; median 24.0; 10 samples; 1 aircraft</title></rect>
+<rect x="186" y="263" width="32" height="28" fill="url(#sparse)"/>
+<rect x="186" y="234" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 25000–30000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="186" y="205" width="32" height="28" fill="#69a4a4"><title>03:00 UTC; 30000–35000 ft; median 63.5; 54 samples; 6 aircraft</title></rect>
+<rect x="186" y="176" width="32" height="28" fill="#5c959c"><title>03:00 UTC; 35000–40000 ft; median 72; 63 samples; 9 aircraft</title></rect>
+<rect x="186" y="147" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 40000–45000 ft; median 86.0; 16 samples; 2 aircraft</title></rect>
+<rect x="186" y="147" width="32" height="28" fill="url(#sparse)"/>
+<rect x="186" y="118" width="32" height="28" fill="#f0f1f3"><title>03:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="219" y="379" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 0–5000 ft; median 31.0; 8 samples; 1 aircraft</title></rect>
+<rect x="219" y="379" width="32" height="28" fill="url(#sparse)"/>
+<rect x="219" y="350" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 5000–10000 ft; median 30.0; 4 samples; 2 aircraft</title></rect>
+<rect x="219" y="350" width="32" height="28" fill="url(#sparse)"/>
+<rect x="219" y="321" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 10000–15000 ft; median 28; 3 samples; 2 aircraft</title></rect>
+<rect x="219" y="321" width="32" height="28" fill="url(#sparse)"/>
+<rect x="219" y="292" width="32" height="28" fill="#d5e5db"><title>04:00 UTC; 15000–20000 ft; median 15.5; 6 samples; 3 aircraft</title></rect>
+<rect x="219" y="263" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 20000–25000 ft; median 13; 5 samples; 2 aircraft</title></rect>
+<rect x="219" y="263" width="32" height="28" fill="url(#sparse)"/>
+<rect x="219" y="234" width="32" height="28" fill="#44798e"><title>04:00 UTC; 25000–30000 ft; median 88; 7 samples; 3 aircraft</title></rect>
+<rect x="219" y="205" width="32" height="28" fill="#6ba6a5"><title>04:00 UTC; 30000–35000 ft; median 62.0; 100 samples; 10 aircraft</title></rect>
+<rect x="219" y="176" width="32" height="28" fill="#4d8393"><title>04:00 UTC; 35000–40000 ft; median 82; 139 samples; 18 aircraft</title></rect>
+<rect x="219" y="147" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 40000–45000 ft; median 61.5; 16 samples; 2 aircraft</title></rect>
+<rect x="219" y="147" width="32" height="28" fill="url(#sparse)"/>
+<rect x="219" y="118" width="32" height="28" fill="#f0f1f3"><title>04:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="252" y="379" width="32" height="28" fill="#bfdcd3"><title>05:00 UTC; 0–5000 ft; median 26.5; 14 samples; 4 aircraft</title></rect>
+<rect x="252" y="350" width="32" height="28" fill="#c6dfd5"><title>05:00 UTC; 5000–10000 ft; median 23; 21 samples; 7 aircraft</title></rect>
+<rect x="252" y="321" width="32" height="28" fill="#c6dfd5"><title>05:00 UTC; 10000–15000 ft; median 23.0; 22 samples; 9 aircraft</title></rect>
+<rect x="252" y="292" width="32" height="28" fill="#d2e3da"><title>05:00 UTC; 15000–20000 ft; median 17; 33 samples; 10 aircraft</title></rect>
+<rect x="252" y="263" width="32" height="28" fill="#badad1"><title>05:00 UTC; 20000–25000 ft; median 29; 45 samples; 13 aircraft</title></rect>
+<rect x="252" y="234" width="32" height="28" fill="#68a3a3"><title>05:00 UTC; 25000–30000 ft; median 64; 43 samples; 16 aircraft</title></rect>
+<rect x="252" y="205" width="32" height="28" fill="#44698a"><title>05:00 UTC; 30000–35000 ft; median 99; 159 samples; 26 aircraft</title></rect>
+<rect x="252" y="176" width="32" height="28" fill="#528896"><title>05:00 UTC; 35000–40000 ft; median 79; 387 samples; 42 aircraft</title></rect>
+<rect x="252" y="147" width="32" height="28" fill="#58909a"><title>05:00 UTC; 40000–45000 ft; median 75; 19 samples; 5 aircraft</title></rect>
+<rect x="252" y="118" width="32" height="28" fill="#f0f1f3"><title>05:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="285" y="379" width="32" height="28" fill="#c2ddd4"><title>06:00 UTC; 0–5000 ft; median 25; 71 samples; 22 aircraft</title></rect>
+<rect x="285" y="350" width="32" height="28" fill="#c6dfd5"><title>06:00 UTC; 5000–10000 ft; median 23; 75 samples; 28 aircraft</title></rect>
+<rect x="285" y="321" width="32" height="28" fill="#cee2d8"><title>06:00 UTC; 10000–15000 ft; median 19.0; 72 samples; 32 aircraft</title></rect>
+<rect x="285" y="292" width="32" height="28" fill="#cbe1d7"><title>06:00 UTC; 15000–20000 ft; median 20.5; 58 samples; 28 aircraft</title></rect>
+<rect x="285" y="263" width="32" height="28" fill="#b7d8cf"><title>06:00 UTC; 20000–25000 ft; median 30.5; 82 samples; 38 aircraft</title></rect>
+<rect x="285" y="234" width="32" height="28" fill="#5e979d"><title>06:00 UTC; 25000–30000 ft; median 71; 153 samples; 44 aircraft</title></rect>
+<rect x="285" y="205" width="32" height="28" fill="#614271"><title>06:00 UTC; 30000–35000 ft; median 132; 303 samples; 59 aircraft</title></rect>
+<rect x="285" y="176" width="32" height="28" fill="#41748c"><title>06:00 UTC; 35000–40000 ft; median 91.0; 416 samples; 52 aircraft</title></rect>
+<rect x="285" y="147" width="32" height="28" fill="#4b8092"><title>06:00 UTC; 40000–45000 ft; median 83.5; 26 samples; 3 aircraft</title></rect>
+<rect x="285" y="118" width="32" height="28" fill="#f0f1f3"><title>06:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="318" y="379" width="32" height="28" fill="#c0dcd3"><title>07:00 UTC; 0–5000 ft; median 26; 125 samples; 39 aircraft</title></rect>
+<rect x="318" y="350" width="32" height="28" fill="#c6dfd5"><title>07:00 UTC; 5000–10000 ft; median 23; 117 samples; 47 aircraft</title></rect>
+<rect x="318" y="321" width="32" height="28" fill="#cee2d8"><title>07:00 UTC; 10000–15000 ft; median 19.0; 132 samples; 49 aircraft</title></rect>
+<rect x="318" y="292" width="32" height="28" fill="#d2e3da"><title>07:00 UTC; 15000–20000 ft; median 17.0; 144 samples; 48 aircraft</title></rect>
+<rect x="318" y="263" width="32" height="28" fill="#9dc8c1"><title>07:00 UTC; 20000–25000 ft; median 41.0; 170 samples; 56 aircraft</title></rect>
+<rect x="318" y="234" width="32" height="28" fill="#4a5385"><title>07:00 UTC; 25000–30000 ft; median 116.0; 248 samples; 60 aircraft</title></rect>
+<rect x="318" y="205" width="32" height="28" fill="#663e6c"><title>07:00 UTC; 30000–35000 ft; median 135; 451 samples; 78 aircraft</title></rect>
+<rect x="318" y="176" width="32" height="28" fill="#446b8a"><title>07:00 UTC; 35000–40000 ft; median 98.0; 592 samples; 68 aircraft</title></rect>
+<rect x="318" y="147" width="32" height="28" fill="#5a939b"><title>07:00 UTC; 40000–45000 ft; median 73; 105 samples; 8 aircraft</title></rect>
+<rect x="318" y="118" width="32" height="28" fill="#f0f1f3"><title>07:00 UTC; 45000–50000 ft; median 42; 11 samples; 1 aircraft</title></rect>
+<rect x="318" y="118" width="32" height="28" fill="url(#sparse)"/>
+<rect x="351" y="379" width="32" height="28" fill="#c0dcd3"><title>08:00 UTC; 0–5000 ft; median 26; 119 samples; 35 aircraft</title></rect>
+<rect x="351" y="350" width="32" height="28" fill="#d0e3d9"><title>08:00 UTC; 5000–10000 ft; median 18.0; 142 samples; 51 aircraft</title></rect>
+<rect x="351" y="321" width="32" height="28" fill="#d6e5db"><title>08:00 UTC; 10000–15000 ft; median 15.0; 142 samples; 54 aircraft</title></rect>
+<rect x="351" y="292" width="32" height="28" fill="#d2e3da"><title>08:00 UTC; 15000–20000 ft; median 17.0; 140 samples; 46 aircraft</title></rect>
+<rect x="351" y="263" width="32" height="28" fill="#7fb5b1"><title>08:00 UTC; 20000–25000 ft; median 53.0; 108 samples; 43 aircraft</title></rect>
+<rect x="351" y="234" width="32" height="28" fill="#594677"><title>08:00 UTC; 25000–30000 ft; median 128; 157 samples; 47 aircraft</title></rect>
+<rect x="351" y="205" width="32" height="28" fill="#6d3a66"><title>08:00 UTC; 30000–35000 ft; median 139.0; 276 samples; 60 aircraft</title></rect>
+<rect x="351" y="176" width="32" height="28" fill="#4a5485"><title>08:00 UTC; 35000–40000 ft; median 115.5; 532 samples; 65 aircraft</title></rect>
+<rect x="351" y="147" width="32" height="28" fill="#59919a"><title>08:00 UTC; 40000–45000 ft; median 74; 73 samples; 8 aircraft</title></rect>
+<rect x="351" y="118" width="32" height="28" fill="#f0f1f3"><title>08:00 UTC; 45000–50000 ft; median 40.5; 4 samples; 1 aircraft</title></rect>
+<rect x="351" y="118" width="32" height="28" fill="url(#sparse)"/>
+<rect x="384" y="379" width="32" height="28" fill="#c2ddd4"><title>09:00 UTC; 0–5000 ft; median 25.0; 148 samples; 37 aircraft</title></rect>
+<rect x="384" y="350" width="32" height="28" fill="#cce1d7"><title>09:00 UTC; 5000–10000 ft; median 20; 143 samples; 46 aircraft</title></rect>
+<rect x="384" y="321" width="32" height="28" fill="#d4e4da"><title>09:00 UTC; 10000–15000 ft; median 16.0; 144 samples; 45 aircraft</title></rect>
+<rect x="384" y="292" width="32" height="28" fill="#d0e3d9"><title>09:00 UTC; 15000–20000 ft; median 18; 203 samples; 47 aircraft</title></rect>
+<rect x="384" y="263" width="32" height="28" fill="#68a3a3"><title>09:00 UTC; 20000–25000 ft; median 64.0; 136 samples; 52 aircraft</title></rect>
+<rect x="384" y="234" width="32" height="28" fill="#683d6b"><title>09:00 UTC; 25000–30000 ft; median 136; 223 samples; 63 aircraft</title></rect>
+<rect x="384" y="205" width="32" height="28" fill="#6f3965"><title>09:00 UTC; 30000–35000 ft; median 140.0; 558 samples; 81 aircraft</title></rect>
+<rect x="384" y="176" width="32" height="28" fill="#504b7f"><title>09:00 UTC; 35000–40000 ft; median 123; 601 samples; 68 aircraft</title></rect>
+<rect x="384" y="147" width="32" height="28" fill="#538a97"><title>09:00 UTC; 40000–45000 ft; median 78; 53 samples; 7 aircraft</title></rect>
+<rect x="384" y="118" width="32" height="28" fill="#f0f1f3"><title>09:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="417" y="379" width="32" height="28" fill="#c4ded4"><title>10:00 UTC; 0–5000 ft; median 24; 157 samples; 44 aircraft</title></rect>
+<rect x="417" y="350" width="32" height="28" fill="#d4e4da"><title>10:00 UTC; 5000–10000 ft; median 16.0; 146 samples; 51 aircraft</title></rect>
+<rect x="417" y="321" width="32" height="28" fill="#dce7dd"><title>10:00 UTC; 10000–15000 ft; median 12; 159 samples; 55 aircraft</title></rect>
+<rect x="417" y="292" width="32" height="28" fill="#cfe2d8"><title>10:00 UTC; 15000–20000 ft; median 18.5; 136 samples; 52 aircraft</title></rect>
+<rect x="417" y="263" width="32" height="28" fill="#4b8092"><title>10:00 UTC; 20000–25000 ft; median 83.5; 156 samples; 63 aircraft</title></rect>
+<rect x="417" y="234" width="32" height="28" fill="#594677"><title>10:00 UTC; 25000–30000 ft; median 128; 213 samples; 61 aircraft</title></rect>
+<rect x="417" y="205" width="32" height="28" fill="#683d6b"><title>10:00 UTC; 30000–35000 ft; median 136.0; 606 samples; 93 aircraft</title></rect>
+<rect x="417" y="176" width="32" height="28" fill="#594677"><title>10:00 UTC; 35000–40000 ft; median 128.0; 580 samples; 61 aircraft</title></rect>
+<rect x="417" y="147" width="32" height="28" fill="#4f8695"><title>10:00 UTC; 40000–45000 ft; median 80.5; 36 samples; 7 aircraft</title></rect>
+<rect x="417" y="118" width="32" height="28" fill="#f0f1f3"><title>10:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="450" y="379" width="32" height="28" fill="#c4ded4"><title>11:00 UTC; 0–5000 ft; median 24.0; 144 samples; 39 aircraft</title></rect>
+<rect x="450" y="350" width="32" height="28" fill="#d2e3da"><title>11:00 UTC; 5000–10000 ft; median 17.0; 130 samples; 42 aircraft</title></rect>
+<rect x="450" y="321" width="32" height="28" fill="#d6e5db"><title>11:00 UTC; 10000–15000 ft; median 15.0; 118 samples; 45 aircraft</title></rect>
+<rect x="450" y="292" width="32" height="28" fill="#bedbd2"><title>11:00 UTC; 15000–20000 ft; median 27; 195 samples; 52 aircraft</title></rect>
+<rect x="450" y="263" width="32" height="28" fill="#466088"><title>11:00 UTC; 20000–25000 ft; median 106.5; 122 samples; 47 aircraft</title></rect>
+<rect x="450" y="234" width="32" height="28" fill="#4a5285"><title>11:00 UTC; 25000–30000 ft; median 117; 107 samples; 36 aircraft</title></rect>
+<rect x="450" y="205" width="32" height="28" fill="#594677"><title>11:00 UTC; 30000–35000 ft; median 128; 513 samples; 75 aircraft</title></rect>
+<rect x="450" y="176" width="32" height="28" fill="#5d4474"><title>11:00 UTC; 35000–40000 ft; median 130.0; 636 samples; 68 aircraft</title></rect>
+<rect x="450" y="147" width="32" height="28" fill="#456589"><title>11:00 UTC; 40000–45000 ft; median 102.0; 42 samples; 5 aircraft</title></rect>
+<rect x="450" y="118" width="32" height="28" fill="#f0f1f3"><title>11:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="483" y="379" width="32" height="28" fill="#c6dfd5"><title>12:00 UTC; 0–5000 ft; median 23; 149 samples; 32 aircraft</title></rect>
+<rect x="483" y="350" width="32" height="28" fill="#d2e3da"><title>12:00 UTC; 5000–10000 ft; median 17; 123 samples; 38 aircraft</title></rect>
+<rect x="483" y="321" width="32" height="28" fill="#d8e6dc"><title>12:00 UTC; 10000–15000 ft; median 14.0; 136 samples; 41 aircraft</title></rect>
+<rect x="483" y="292" width="32" height="28" fill="#b9d9d0"><title>12:00 UTC; 15000–20000 ft; median 29.5; 98 samples; 37 aircraft</title></rect>
+<rect x="483" y="263" width="32" height="28" fill="#456789"><title>12:00 UTC; 20000–25000 ft; median 101.0; 144 samples; 40 aircraft</title></rect>
+<rect x="483" y="234" width="32" height="28" fill="#485a86"><title>12:00 UTC; 25000–30000 ft; median 111; 143 samples; 44 aircraft</title></rect>
+<rect x="483" y="205" width="32" height="28" fill="#4b4e84"><title>12:00 UTC; 30000–35000 ft; median 120; 499 samples; 64 aircraft</title></rect>
+<rect x="483" y="176" width="32" height="28" fill="#594677"><title>12:00 UTC; 35000–40000 ft; median 128.0; 398 samples; 50 aircraft</title></rect>
+<rect x="483" y="147" width="32" height="28" fill="#4a5385"><title>12:00 UTC; 40000–45000 ft; median 116.0; 60 samples; 5 aircraft</title></rect>
+<rect x="483" y="118" width="32" height="28" fill="#f0f1f3"><title>12:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="516" y="379" width="32" height="28" fill="#c8dfd6"><title>13:00 UTC; 0–5000 ft; median 22; 165 samples; 37 aircraft</title></rect>
+<rect x="516" y="350" width="32" height="28" fill="#d2e3da"><title>13:00 UTC; 5000–10000 ft; median 17; 129 samples; 41 aircraft</title></rect>
+<rect x="516" y="321" width="32" height="28" fill="#d1e3d9"><title>13:00 UTC; 10000–15000 ft; median 17.5; 114 samples; 41 aircraft</title></rect>
+<rect x="516" y="292" width="32" height="28" fill="#72aca9"><title>13:00 UTC; 15000–20000 ft; median 58.5; 88 samples; 37 aircraft</title></rect>
+<rect x="516" y="263" width="32" height="28" fill="#42708b"><title>13:00 UTC; 20000–25000 ft; median 94; 117 samples; 48 aircraft</title></rect>
+<rect x="516" y="234" width="32" height="28" fill="#446889"><title>13:00 UTC; 25000–30000 ft; median 100.0; 132 samples; 41 aircraft</title></rect>
+<rect x="516" y="205" width="32" height="28" fill="#475c87"><title>13:00 UTC; 30000–35000 ft; median 109; 407 samples; 68 aircraft</title></rect>
+<rect x="516" y="176" width="32" height="28" fill="#4b4e84"><title>13:00 UTC; 35000–40000 ft; median 120; 629 samples; 65 aircraft</title></rect>
+<rect x="516" y="147" width="32" height="28" fill="#456589"><title>13:00 UTC; 40000–45000 ft; median 102.0; 68 samples; 7 aircraft</title></rect>
+<rect x="516" y="118" width="32" height="28" fill="#f0f1f3"><title>13:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="549" y="379" width="32" height="28" fill="#c8dfd6"><title>14:00 UTC; 0–5000 ft; median 22; 131 samples; 32 aircraft</title></rect>
+<rect x="549" y="350" width="32" height="28" fill="#d6e5db"><title>14:00 UTC; 5000–10000 ft; median 15; 113 samples; 42 aircraft</title></rect>
+<rect x="549" y="321" width="32" height="28" fill="#cce1d7"><title>14:00 UTC; 10000–15000 ft; median 20.0; 160 samples; 44 aircraft</title></rect>
+<rect x="549" y="292" width="32" height="28" fill="#649ea1"><title>14:00 UTC; 15000–20000 ft; median 67; 65 samples; 30 aircraft</title></rect>
+<rect x="549" y="263" width="32" height="28" fill="#42718b"><title>14:00 UTC; 20000–25000 ft; median 93.0; 114 samples; 35 aircraft</title></rect>
+<rect x="549" y="234" width="32" height="28" fill="#42708b"><title>14:00 UTC; 25000–30000 ft; median 94; 139 samples; 39 aircraft</title></rect>
+<rect x="549" y="205" width="32" height="28" fill="#456589"><title>14:00 UTC; 30000–35000 ft; median 102.0; 364 samples; 68 aircraft</title></rect>
+<rect x="549" y="176" width="32" height="28" fill="#475e87"><title>14:00 UTC; 35000–40000 ft; median 108; 419 samples; 48 aircraft</title></rect>
+<rect x="549" y="147" width="32" height="28" fill="#f0f1f3"><title>14:00 UTC; 40000–45000 ft; median 84.0; 12 samples; 2 aircraft</title></rect>
+<rect x="549" y="147" width="32" height="28" fill="url(#sparse)"/>
+<rect x="549" y="118" width="32" height="28" fill="#f0f1f3"><title>14:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="582" y="379" width="32" height="28" fill="#cce1d7"><title>15:00 UTC; 0–5000 ft; median 20; 157 samples; 34 aircraft</title></rect>
+<rect x="582" y="350" width="32" height="28" fill="#d4e4da"><title>15:00 UTC; 5000–10000 ft; median 16.0; 116 samples; 35 aircraft</title></rect>
+<rect x="582" y="321" width="32" height="28" fill="#cce1d7"><title>15:00 UTC; 10000–15000 ft; median 20.0; 132 samples; 41 aircraft</title></rect>
+<rect x="582" y="292" width="32" height="28" fill="#619b9f"><title>15:00 UTC; 15000–20000 ft; median 68.5; 102 samples; 39 aircraft</title></rect>
+<rect x="582" y="263" width="32" height="28" fill="#44798e"><title>15:00 UTC; 20000–25000 ft; median 88.0; 96 samples; 37 aircraft</title></rect>
+<rect x="582" y="234" width="32" height="28" fill="#467a8f"><title>15:00 UTC; 25000–30000 ft; median 87; 143 samples; 41 aircraft</title></rect>
+<rect x="582" y="205" width="32" height="28" fill="#42778d"><title>15:00 UTC; 30000–35000 ft; median 89; 395 samples; 52 aircraft</title></rect>
+<rect x="582" y="176" width="32" height="28" fill="#436c8a"><title>15:00 UTC; 35000–40000 ft; median 97; 293 samples; 36 aircraft</title></rect>
+<rect x="582" y="147" width="32" height="28" fill="#456589"><title>15:00 UTC; 40000–45000 ft; median 102; 57 samples; 3 aircraft</title></rect>
+<rect x="582" y="118" width="32" height="28" fill="#f0f1f3"><title>15:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="615" y="379" width="32" height="28" fill="#d0e3d9"><title>16:00 UTC; 0–5000 ft; median 18; 121 samples; 30 aircraft</title></rect>
+<rect x="615" y="350" width="32" height="28" fill="#d4e4da"><title>16:00 UTC; 5000–10000 ft; median 16.0; 126 samples; 39 aircraft</title></rect>
+<rect x="615" y="321" width="32" height="28" fill="#bddbd2"><title>16:00 UTC; 10000–15000 ft; median 27.5; 146 samples; 45 aircraft</title></rect>
+<rect x="615" y="292" width="32" height="28" fill="#649ea1"><title>16:00 UTC; 15000–20000 ft; median 67; 93 samples; 33 aircraft</title></rect>
+<rect x="615" y="263" width="32" height="28" fill="#497f91"><title>16:00 UTC; 20000–25000 ft; median 84.5; 74 samples; 36 aircraft</title></rect>
+<rect x="615" y="234" width="32" height="28" fill="#528896"><title>16:00 UTC; 25000–30000 ft; median 79.0; 166 samples; 39 aircraft</title></rect>
+<rect x="615" y="205" width="32" height="28" fill="#538a97"><title>16:00 UTC; 30000–35000 ft; median 78.0; 248 samples; 50 aircraft</title></rect>
+<rect x="615" y="176" width="32" height="28" fill="#42728b"><title>16:00 UTC; 35000–40000 ft; median 92; 409 samples; 43 aircraft</title></rect>
+<rect x="615" y="147" width="32" height="28" fill="#f0f1f3"><title>16:00 UTC; 40000–45000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="615" y="118" width="32" height="28" fill="#f0f1f3"><title>16:00 UTC; 45000–50000 ft; median 57.0; 14 samples; 1 aircraft</title></rect>
+<rect x="615" y="118" width="32" height="28" fill="url(#sparse)"/>
+<rect x="648" y="379" width="32" height="28" fill="#cee2d8"><title>17:00 UTC; 0–5000 ft; median 19; 169 samples; 40 aircraft</title></rect>
+<rect x="648" y="350" width="32" height="28" fill="#d2e3da"><title>17:00 UTC; 5000–10000 ft; median 17; 139 samples; 47 aircraft</title></rect>
+<rect x="648" y="321" width="32" height="28" fill="#a9d0c8"><title>17:00 UTC; 10000–15000 ft; median 36; 163 samples; 55 aircraft</title></rect>
+<rect x="648" y="292" width="32" height="28" fill="#66a1a2"><title>17:00 UTC; 15000–20000 ft; median 65; 131 samples; 48 aircraft</title></rect>
+<rect x="648" y="263" width="32" height="28" fill="#538a97"><title>17:00 UTC; 20000–25000 ft; median 78; 103 samples; 49 aircraft</title></rect>
+<rect x="648" y="234" width="32" height="28" fill="#58909a"><title>17:00 UTC; 25000–30000 ft; median 75.0; 144 samples; 51 aircraft</title></rect>
+<rect x="648" y="205" width="32" height="28" fill="#629ca0"><title>17:00 UTC; 30000–35000 ft; median 68.0; 304 samples; 56 aircraft</title></rect>
+<rect x="648" y="176" width="32" height="28" fill="#548b97"><title>17:00 UTC; 35000–40000 ft; median 77.5; 440 samples; 51 aircraft</title></rect>
+<rect x="648" y="147" width="32" height="28" fill="#4e8594"><title>17:00 UTC; 40000–45000 ft; median 81.0; 30 samples; 4 aircraft</title></rect>
+<rect x="648" y="118" width="32" height="28" fill="#f0f1f3"><title>17:00 UTC; 45000–50000 ft; median 62.0; 2 samples; 1 aircraft</title></rect>
+<rect x="648" y="118" width="32" height="28" fill="url(#sparse)"/>
+<rect x="681" y="379" width="32" height="28" fill="#cee2d8"><title>18:00 UTC; 0–5000 ft; median 19; 153 samples; 36 aircraft</title></rect>
+<rect x="681" y="350" width="32" height="28" fill="#d8e6dc"><title>18:00 UTC; 5000–10000 ft; median 14; 141 samples; 44 aircraft</title></rect>
+<rect x="681" y="321" width="32" height="28" fill="#a2cbc4"><title>18:00 UTC; 10000–15000 ft; median 39.0; 144 samples; 46 aircraft</title></rect>
+<rect x="681" y="292" width="32" height="28" fill="#69a5a4"><title>18:00 UTC; 15000–20000 ft; median 63; 153 samples; 46 aircraft</title></rect>
+<rect x="681" y="263" width="32" height="28" fill="#5e979d"><title>18:00 UTC; 20000–25000 ft; median 71.0; 112 samples; 41 aircraft</title></rect>
+<rect x="681" y="234" width="32" height="28" fill="#66a1a2"><title>18:00 UTC; 25000–30000 ft; median 65; 145 samples; 47 aircraft</title></rect>
+<rect x="681" y="205" width="32" height="28" fill="#75afab"><title>18:00 UTC; 30000–35000 ft; median 57.0; 298 samples; 53 aircraft</title></rect>
+<rect x="681" y="176" width="32" height="28" fill="#68a3a3"><title>18:00 UTC; 35000–40000 ft; median 64.0; 454 samples; 50 aircraft</title></rect>
+<rect x="681" y="147" width="32" height="28" fill="#f0f1f3"><title>18:00 UTC; 40000–45000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="681" y="118" width="32" height="28" fill="#f0f1f3"><title>18:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="714" y="379" width="32" height="28" fill="#cae0d7"><title>19:00 UTC; 0–5000 ft; median 21; 147 samples; 32 aircraft</title></rect>
+<rect x="714" y="350" width="32" height="28" fill="#cce1d7"><title>19:00 UTC; 5000–10000 ft; median 20; 115 samples; 39 aircraft</title></rect>
+<rect x="714" y="321" width="32" height="28" fill="#94c2bc"><title>19:00 UTC; 10000–15000 ft; median 44.5; 126 samples; 40 aircraft</title></rect>
+<rect x="714" y="292" width="32" height="28" fill="#6ba6a5"><title>19:00 UTC; 15000–20000 ft; median 62; 79 samples; 34 aircraft</title></rect>
+<rect x="714" y="263" width="32" height="28" fill="#69a5a4"><title>19:00 UTC; 20000–25000 ft; median 63; 81 samples; 35 aircraft</title></rect>
+<rect x="714" y="234" width="32" height="28" fill="#73adaa"><title>19:00 UTC; 25000–30000 ft; median 58; 149 samples; 41 aircraft</title></rect>
+<rect x="714" y="205" width="32" height="28" fill="#7db3af"><title>19:00 UTC; 30000–35000 ft; median 54.0; 248 samples; 48 aircraft</title></rect>
+<rect x="714" y="176" width="32" height="28" fill="#6eaaa7"><title>19:00 UTC; 35000–40000 ft; median 60.0; 412 samples; 38 aircraft</title></rect>
+<rect x="714" y="147" width="32" height="28" fill="#75afab"><title>19:00 UTC; 40000–45000 ft; median 57; 25 samples; 4 aircraft</title></rect>
+<rect x="714" y="118" width="32" height="28" fill="#f0f1f3"><title>19:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="747" y="379" width="32" height="28" fill="#d0e3d9"><title>20:00 UTC; 0–5000 ft; median 18.0; 128 samples; 30 aircraft</title></rect>
+<rect x="747" y="350" width="32" height="28" fill="#c8dfd6"><title>20:00 UTC; 5000–10000 ft; median 22.0; 124 samples; 36 aircraft</title></rect>
+<rect x="747" y="321" width="32" height="28" fill="#95c3bd"><title>20:00 UTC; 10000–15000 ft; median 44.0; 154 samples; 43 aircraft</title></rect>
+<rect x="747" y="292" width="32" height="28" fill="#73adaa"><title>20:00 UTC; 15000–20000 ft; median 58; 91 samples; 40 aircraft</title></rect>
+<rect x="747" y="263" width="32" height="28" fill="#78b0ac"><title>20:00 UTC; 20000–25000 ft; median 56.0; 120 samples; 47 aircraft</title></rect>
+<rect x="747" y="234" width="32" height="28" fill="#7fb5b1"><title>20:00 UTC; 25000–30000 ft; median 53; 193 samples; 56 aircraft</title></rect>
+<rect x="747" y="205" width="32" height="28" fill="#84b8b3"><title>20:00 UTC; 30000–35000 ft; median 51.0; 314 samples; 57 aircraft</title></rect>
+<rect x="747" y="176" width="32" height="28" fill="#88bab5"><title>20:00 UTC; 35000–40000 ft; median 49.5; 438 samples; 47 aircraft</title></rect>
+<rect x="747" y="147" width="32" height="28" fill="#f0f1f3"><title>20:00 UTC; 40000–45000 ft; median 40.5; 10 samples; 2 aircraft</title></rect>
+<rect x="747" y="147" width="32" height="28" fill="url(#sparse)"/>
+<rect x="747" y="118" width="32" height="28" fill="#f0f1f3"><title>20:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="780" y="379" width="32" height="28" fill="#cce1d7"><title>21:00 UTC; 0–5000 ft; median 20; 97 samples; 20 aircraft</title></rect>
+<rect x="780" y="350" width="32" height="28" fill="#c2ddd4"><title>21:00 UTC; 5000–10000 ft; median 25; 53 samples; 18 aircraft</title></rect>
+<rect x="780" y="321" width="32" height="28" fill="#82b7b2"><title>21:00 UTC; 10000–15000 ft; median 52; 87 samples; 21 aircraft</title></rect>
+<rect x="780" y="292" width="32" height="28" fill="#73adaa"><title>21:00 UTC; 15000–20000 ft; median 58.0; 42 samples; 18 aircraft</title></rect>
+<rect x="780" y="263" width="32" height="28" fill="#73adaa"><title>21:00 UTC; 20000–25000 ft; median 58; 51 samples; 21 aircraft</title></rect>
+<rect x="780" y="234" width="32" height="28" fill="#8cbdb7"><title>21:00 UTC; 25000–30000 ft; median 48; 107 samples; 37 aircraft</title></rect>
+<rect x="780" y="205" width="32" height="28" fill="#82b7b2"><title>21:00 UTC; 30000–35000 ft; median 52; 259 samples; 45 aircraft</title></rect>
+<rect x="780" y="176" width="32" height="28" fill="#87bab5"><title>21:00 UTC; 35000–40000 ft; median 50.0; 410 samples; 40 aircraft</title></rect>
+<rect x="780" y="147" width="32" height="28" fill="#f0f1f3"><title>21:00 UTC; 40000–45000 ft; median 42.0; 22 samples; 2 aircraft</title></rect>
+<rect x="780" y="147" width="32" height="28" fill="url(#sparse)"/>
+<rect x="780" y="118" width="32" height="28" fill="#f0f1f3"><title>21:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="813" y="379" width="32" height="28" fill="#c7dfd6"><title>22:00 UTC; 0–5000 ft; median 22.5; 158 samples; 26 aircraft</title></rect>
+<rect x="813" y="350" width="32" height="28" fill="#bedbd2"><title>22:00 UTC; 5000–10000 ft; median 27.0; 106 samples; 31 aircraft</title></rect>
+<rect x="813" y="321" width="32" height="28" fill="#8ebeb9"><title>22:00 UTC; 10000–15000 ft; median 47.0; 106 samples; 35 aircraft</title></rect>
+<rect x="813" y="292" width="32" height="28" fill="#6faba8"><title>22:00 UTC; 15000–20000 ft; median 59.5; 70 samples; 35 aircraft</title></rect>
+<rect x="813" y="263" width="32" height="28" fill="#78b0ac"><title>22:00 UTC; 20000–25000 ft; median 56; 59 samples; 29 aircraft</title></rect>
+<rect x="813" y="234" width="32" height="28" fill="#87bab5"><title>22:00 UTC; 25000–30000 ft; median 50; 79 samples; 27 aircraft</title></rect>
+<rect x="813" y="205" width="32" height="28" fill="#78b0ac"><title>22:00 UTC; 30000–35000 ft; median 56.0; 108 samples; 24 aircraft</title></rect>
+<rect x="813" y="176" width="32" height="28" fill="#7db3af"><title>22:00 UTC; 35000–40000 ft; median 54.0; 224 samples; 24 aircraft</title></rect>
+<rect x="813" y="147" width="32" height="28" fill="#6ba6a5"><title>22:00 UTC; 40000–45000 ft; median 62; 13 samples; 3 aircraft</title></rect>
+<rect x="813" y="118" width="32" height="28" fill="#f0f1f3"><title>22:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<rect x="846" y="379" width="32" height="28" fill="#c4ded4"><title>23:00 UTC; 0–5000 ft; median 24; 139 samples; 22 aircraft</title></rect>
+<rect x="846" y="350" width="32" height="28" fill="#b3d6cd"><title>23:00 UTC; 5000–10000 ft; median 32; 95 samples; 23 aircraft</title></rect>
+<rect x="846" y="321" width="32" height="28" fill="#8fbfb9"><title>23:00 UTC; 10000–15000 ft; median 46.5; 72 samples; 24 aircraft</title></rect>
+<rect x="846" y="292" width="32" height="28" fill="#69a5a4"><title>23:00 UTC; 15000–20000 ft; median 63.0; 56 samples; 24 aircraft</title></rect>
+<rect x="846" y="263" width="32" height="28" fill="#7fb5b1"><title>23:00 UTC; 20000–25000 ft; median 53; 49 samples; 20 aircraft</title></rect>
+<rect x="846" y="234" width="32" height="28" fill="#89bbb6"><title>23:00 UTC; 25000–30000 ft; median 49; 51 samples; 17 aircraft</title></rect>
+<rect x="846" y="205" width="32" height="28" fill="#75afab"><title>23:00 UTC; 30000–35000 ft; median 57; 81 samples; 17 aircraft</title></rect>
+<rect x="846" y="176" width="32" height="28" fill="#78b0ac"><title>23:00 UTC; 35000–40000 ft; median 56.0; 150 samples; 17 aircraft</title></rect>
+<rect x="846" y="147" width="32" height="28" fill="#7fb5b1"><title>23:00 UTC; 40000–45000 ft; median 53; 29 samples; 4 aircraft</title></rect>
+<rect x="846" y="118" width="32" height="28" fill="#f0f1f3"><title>23:00 UTC; 45000–50000 ft; median None; 0 samples; 0 aircraft</title></rect>
+<text x="79" y="413" font-size="12" text-anchor="end">0k</text>
+<text x="79" y="384" font-size="12" text-anchor="end">5k</text>
+<text x="79" y="355" font-size="12" text-anchor="end">10k</text>
+<text x="79" y="326" font-size="12" text-anchor="end">15k</text>
+<text x="79" y="297" font-size="12" text-anchor="end">20k</text>
+<text x="79" y="268" font-size="12" text-anchor="end">25k</text>
+<text x="79" y="239" font-size="12" text-anchor="end">30k</text>
+<text x="79" y="210" font-size="12" text-anchor="end">35k</text>
+<text x="79" y="181" font-size="12" text-anchor="end">40k</text>
+<text x="79" y="152" font-size="12" text-anchor="end">45k</text>
+<text x="79" y="123" font-size="12" text-anchor="end">50k</text>
+<text x="87" y="429" font-size="12" text-anchor="middle">00:00</text>
+<text x="186" y="429" font-size="12" text-anchor="middle">03:00</text>
+<text x="285" y="429" font-size="12" text-anchor="middle">06:00</text>
+<text x="384" y="429" font-size="12" text-anchor="middle">09:00</text>
+<text x="483" y="429" font-size="12" text-anchor="middle">12:00</text>
+<text x="582" y="429" font-size="12" text-anchor="middle">15:00</text>
+<text x="681" y="429" font-size="12" text-anchor="middle">18:00</text>
+<text x="780" y="429" font-size="12" text-anchor="middle">21:00</text>
+<text x="879" y="429" font-size="12" text-anchor="middle">24:00</text>
+<text x="27" y="107" font-size="12" >ft</text>
+<rect x="87.0" y="451" width="2.6" height="14" fill="#f4f1e6"/>
+<rect x="89.5" y="451" width="2.6" height="14" fill="#f2f0e5"/>
+<rect x="92.0" y="451" width="2.6" height="14" fill="#f0efe5"/>
+<rect x="94.5" y="451" width="2.6" height="14" fill="#eeefe4"/>
+<rect x="97.0" y="451" width="2.6" height="14" fill="#eceee3"/>
+<rect x="99.5" y="451" width="2.6" height="14" fill="#ebede3"/>
+<rect x="102.0" y="451" width="2.6" height="14" fill="#e9ece2"/>
+<rect x="104.5" y="451" width="2.6" height="14" fill="#e7ece1"/>
+<rect x="107.0" y="451" width="2.6" height="14" fill="#e5ebe0"/>
+<rect x="109.5" y="451" width="2.6" height="14" fill="#e3eae0"/>
+<rect x="112.0" y="451" width="2.6" height="14" fill="#e1e9df"/>
+<rect x="114.5" y="451" width="2.6" height="14" fill="#dfe9de"/>
+<rect x="117.0" y="451" width="2.6" height="14" fill="#dde8de"/>
+<rect x="119.5" y="451" width="2.6" height="14" fill="#dbe7dd"/>
+<rect x="122.0" y="451" width="2.6" height="14" fill="#dae6dc"/>
+<rect x="124.5" y="451" width="2.6" height="14" fill="#d8e6dc"/>
+<rect x="127.0" y="451" width="2.6" height="14" fill="#d6e5db"/>
+<rect x="129.5" y="451" width="2.6" height="14" fill="#d4e4da"/>
+<rect x="132.0" y="451" width="2.6" height="14" fill="#d2e3da"/>
+<rect x="134.5" y="451" width="2.6" height="14" fill="#d0e3d9"/>
+<rect x="137.0" y="451" width="2.6" height="14" fill="#cee2d8"/>
+<rect x="139.5" y="451" width="2.6" height="14" fill="#cce1d7"/>
+<rect x="142.0" y="451" width="2.6" height="14" fill="#cae0d7"/>
+<rect x="144.5" y="451" width="2.6" height="14" fill="#c9e0d6"/>
+<rect x="147.0" y="451" width="2.6" height="14" fill="#c7dfd5"/>
+<rect x="149.5" y="451" width="2.6" height="14" fill="#c5ded5"/>
+<rect x="152.0" y="451" width="2.6" height="14" fill="#c3ddd4"/>
+<rect x="154.5" y="451" width="2.6" height="14" fill="#c1ddd3"/>
+<rect x="157.0" y="451" width="2.6" height="14" fill="#bfdcd3"/>
+<rect x="159.5" y="451" width="2.6" height="14" fill="#bddbd2"/>
+<rect x="162.0" y="451" width="2.6" height="14" fill="#bbdad1"/>
+<rect x="164.5" y="451" width="2.6" height="14" fill="#badad1"/>
+<rect x="167.0" y="451" width="2.6" height="14" fill="#b8d9d0"/>
+<rect x="169.5" y="451" width="2.6" height="14" fill="#b5d7ce"/>
+<rect x="172.0" y="451" width="2.6" height="14" fill="#b3d6cd"/>
+<rect x="174.5" y="451" width="2.6" height="14" fill="#b1d4cc"/>
+<rect x="177.0" y="451" width="2.6" height="14" fill="#aed3cb"/>
+<rect x="179.5" y="451" width="2.6" height="14" fill="#acd1c9"/>
+<rect x="182.0" y="451" width="2.6" height="14" fill="#aad0c8"/>
+<rect x="184.5" y="451" width="2.6" height="14" fill="#a7cec7"/>
+<rect x="187.0" y="451" width="2.6" height="14" fill="#a5cdc5"/>
+<rect x="189.5" y="451" width="2.6" height="14" fill="#a3cbc4"/>
+<rect x="192.0" y="451" width="2.6" height="14" fill="#a0cac3"/>
+<rect x="194.5" y="451" width="2.6" height="14" fill="#9ec8c2"/>
+<rect x="197.0" y="451" width="2.6" height="14" fill="#9cc7c0"/>
+<rect x="199.5" y="451" width="2.6" height="14" fill="#99c5bf"/>
+<rect x="202.0" y="451" width="2.6" height="14" fill="#97c4be"/>
+<rect x="204.5" y="451" width="2.6" height="14" fill="#95c3bc"/>
+<rect x="207.0" y="451" width="2.6" height="14" fill="#92c1bb"/>
+<rect x="209.5" y="451" width="2.6" height="14" fill="#90c0ba"/>
+<rect x="212.0" y="451" width="2.6" height="14" fill="#8ebeb9"/>
+<rect x="214.5" y="451" width="2.6" height="14" fill="#8bbdb7"/>
+<rect x="217.0" y="451" width="2.6" height="14" fill="#89bbb6"/>
+<rect x="219.5" y="451" width="2.6" height="14" fill="#87bab5"/>
+<rect x="222.0" y="451" width="2.6" height="14" fill="#84b8b3"/>
+<rect x="224.5" y="451" width="2.6" height="14" fill="#82b7b2"/>
+<rect x="227.0" y="451" width="2.6" height="14" fill="#80b5b1"/>
+<rect x="229.5" y="451" width="2.6" height="14" fill="#7db4b0"/>
+<rect x="232.0" y="451" width="2.6" height="14" fill="#7bb2ae"/>
+<rect x="234.5" y="451" width="2.6" height="14" fill="#79b1ad"/>
+<rect x="237.0" y="451" width="2.6" height="14" fill="#76afac"/>
+<rect x="239.5" y="451" width="2.6" height="14" fill="#74aeaa"/>
+<rect x="242.0" y="451" width="2.6" height="14" fill="#72aca9"/>
+<rect x="244.5" y="451" width="2.6" height="14" fill="#6faba8"/>
+<rect x="247.0" y="451" width="2.6" height="14" fill="#6da9a7"/>
+<rect x="249.5" y="451" width="2.6" height="14" fill="#6ca8a6"/>
+<rect x="252.0" y="451" width="2.6" height="14" fill="#6ba6a5"/>
+<rect x="254.5" y="451" width="2.6" height="14" fill="#69a4a4"/>
+<rect x="257.0" y="451" width="2.6" height="14" fill="#68a3a3"/>
+<rect x="259.5" y="451" width="2.6" height="14" fill="#66a1a2"/>
+<rect x="262.0" y="451" width="2.6" height="14" fill="#659fa2"/>
+<rect x="264.5" y="451" width="2.6" height="14" fill="#649ea1"/>
+<rect x="267.0" y="451" width="2.6" height="14" fill="#629ca0"/>
+<rect x="269.5" y="451" width="2.6" height="14" fill="#619a9f"/>
+<rect x="272.0" y="451" width="2.6" height="14" fill="#5f999e"/>
+<rect x="274.5" y="451" width="2.6" height="14" fill="#5e979d"/>
+<rect x="277.0" y="451" width="2.6" height="14" fill="#5c959c"/>
+<rect x="279.5" y="451" width="2.6" height="14" fill="#5b949c"/>
+<rect x="282.0" y="451" width="2.6" height="14" fill="#5a929b"/>
+<rect x="284.5" y="451" width="2.6" height="14" fill="#58909a"/>
+<rect x="287.0" y="451" width="2.6" height="14" fill="#578f99"/>
+<rect x="289.5" y="451" width="2.6" height="14" fill="#558d98"/>
+<rect x="292.0" y="451" width="2.6" height="14" fill="#548b97"/>
+<rect x="294.5" y="451" width="2.6" height="14" fill="#538a97"/>
+<rect x="297.0" y="451" width="2.6" height="14" fill="#518896"/>
+<rect x="299.5" y="451" width="2.6" height="14" fill="#508695"/>
+<rect x="302.0" y="451" width="2.6" height="14" fill="#4e8594"/>
+<rect x="304.5" y="451" width="2.6" height="14" fill="#4d8393"/>
+<rect x="307.0" y="451" width="2.6" height="14" fill="#4b8192"/>
+<rect x="309.5" y="451" width="2.6" height="14" fill="#4a8091"/>
+<rect x="312.0" y="451" width="2.6" height="14" fill="#497e91"/>
+<rect x="314.5" y="451" width="2.6" height="14" fill="#477c90"/>
+<rect x="317.0" y="451" width="2.6" height="14" fill="#467b8f"/>
+<rect x="319.5" y="451" width="2.6" height="14" fill="#44798e"/>
+<rect x="322.0" y="451" width="2.6" height="14" fill="#43778d"/>
+<rect x="324.5" y="451" width="2.6" height="14" fill="#42768c"/>
+<rect x="327.0" y="451" width="2.6" height="14" fill="#41748c"/>
+<rect x="329.5" y="451" width="2.6" height="14" fill="#42738c"/>
+<rect x="332.0" y="451" width="2.6" height="14" fill="#42728b"/>
+<rect x="334.5" y="451" width="2.6" height="14" fill="#42718b"/>
+<rect x="337.0" y="451" width="2.6" height="14" fill="#426f8b"/>
+<rect x="339.5" y="451" width="2.6" height="14" fill="#436e8b"/>
+<rect x="342.0" y="451" width="2.6" height="14" fill="#436d8a"/>
+<rect x="344.5" y="451" width="2.6" height="14" fill="#436c8a"/>
+<rect x="347.0" y="451" width="2.6" height="14" fill="#446a8a"/>
+<rect x="349.5" y="451" width="2.6" height="14" fill="#44698a"/>
+<rect x="352.0" y="451" width="2.6" height="14" fill="#446889"/>
+<rect x="354.5" y="451" width="2.6" height="14" fill="#456789"/>
+<rect x="357.0" y="451" width="2.6" height="14" fill="#456689"/>
+<rect x="359.5" y="451" width="2.6" height="14" fill="#456489"/>
+<rect x="362.0" y="451" width="2.6" height="14" fill="#466388"/>
+<rect x="364.5" y="451" width="2.6" height="14" fill="#466288"/>
+<rect x="367.0" y="451" width="2.6" height="14" fill="#466188"/>
+<rect x="369.5" y="451" width="2.6" height="14" fill="#475f88"/>
+<rect x="372.0" y="451" width="2.6" height="14" fill="#475e87"/>
+<rect x="374.5" y="451" width="2.6" height="14" fill="#475d87"/>
+<rect x="377.0" y="451" width="2.6" height="14" fill="#475c87"/>
+<rect x="379.5" y="451" width="2.6" height="14" fill="#485b87"/>
+<rect x="382.0" y="451" width="2.6" height="14" fill="#485986"/>
+<rect x="384.5" y="451" width="2.6" height="14" fill="#485886"/>
+<rect x="387.0" y="451" width="2.6" height="14" fill="#495786"/>
+<rect x="389.5" y="451" width="2.6" height="14" fill="#495686"/>
+<rect x="392.0" y="451" width="2.6" height="14" fill="#495485"/>
+<rect x="394.5" y="451" width="2.6" height="14" fill="#4a5385"/>
+<rect x="397.0" y="451" width="2.6" height="14" fill="#4a5285"/>
+<rect x="399.5" y="451" width="2.6" height="14" fill="#4a5185"/>
+<rect x="402.0" y="451" width="2.6" height="14" fill="#4b4f84"/>
+<rect x="404.5" y="451" width="2.6" height="14" fill="#4b4e84"/>
+<rect x="407.0" y="451" width="2.6" height="14" fill="#4c4d83"/>
+<rect x="409.5" y="451" width="2.6" height="14" fill="#4e4c81"/>
+<rect x="412.0" y="451" width="2.6" height="14" fill="#504b80"/>
+<rect x="414.5" y="451" width="2.6" height="14" fill="#514a7e"/>
+<rect x="417.0" y="451" width="2.6" height="14" fill="#53497d"/>
+<rect x="419.5" y="451" width="2.6" height="14" fill="#55487b"/>
+<rect x="422.0" y="451" width="2.6" height="14" fill="#57477a"/>
+<rect x="424.5" y="451" width="2.6" height="14" fill="#584678"/>
+<rect x="427.0" y="451" width="2.6" height="14" fill="#5a4577"/>
+<rect x="429.5" y="451" width="2.6" height="14" fill="#5c4476"/>
+<rect x="432.0" y="451" width="2.6" height="14" fill="#5d4374"/>
+<rect x="434.5" y="451" width="2.6" height="14" fill="#5f4273"/>
+<rect x="437.0" y="451" width="2.6" height="14" fill="#614271"/>
+<rect x="439.5" y="451" width="2.6" height="14" fill="#624170"/>
+<rect x="442.0" y="451" width="2.6" height="14" fill="#64406e"/>
+<rect x="444.5" y="451" width="2.6" height="14" fill="#663f6d"/>
+<rect x="447.0" y="451" width="2.6" height="14" fill="#683e6b"/>
+<rect x="449.5" y="451" width="2.6" height="14" fill="#693d6a"/>
+<rect x="452.0" y="451" width="2.6" height="14" fill="#6b3c68"/>
+<rect x="454.5" y="451" width="2.6" height="14" fill="#6d3b67"/>
+<rect x="457.0" y="451" width="2.6" height="14" fill="#6e3a65"/>
+<rect x="459.5" y="451" width="2.6" height="14" fill="#703964"/>
+<rect x="462.0" y="451" width="2.6" height="14" fill="#723862"/>
+<rect x="464.5" y="451" width="2.6" height="14" fill="#733761"/>
+<rect x="467.0" y="451" width="2.6" height="14" fill="#75365f"/>
+<rect x="469.5" y="451" width="2.6" height="14" fill="#77355e"/>
+<rect x="472.0" y="451" width="2.6" height="14" fill="#79345c"/>
+<rect x="474.5" y="451" width="2.6" height="14" fill="#7a335b"/>
+<rect x="477.0" y="451" width="2.6" height="14" fill="#7c3259"/>
+<rect x="479.5" y="451" width="2.6" height="14" fill="#7e3158"/>
+<rect x="482.0" y="451" width="2.6" height="14" fill="#7f3056"/>
+<rect x="484.5" y="451" width="2.6" height="14" fill="#812f55"/>
+<text x="87" y="482" font-size="12" >0 kt</text>
+<text x="487" y="482" font-size="12" text-anchor="end">150 kt</text>
+<rect x="540" y="451" width="18" height="14" fill="#f0f1f3"/><rect x="540" y="451" width="18" height="14" fill="url(#sparse)"/>
+<text x="565" y="463" font-size="12" >1–2 aircraft</text>
+<rect x="705" y="451" width="18" height="14" fill="#f0f1f3"/>
+<text x="730" y="463" font-size="12" >No eligible data</text>
+<text x="28" y="512" font-size="12" >Preliminary decoder values · no interpolation · colour saturates at scale limits · not validated weather.</text>
+</g></svg>
